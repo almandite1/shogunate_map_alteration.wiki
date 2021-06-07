@@ -1,0 +1,3 @@
+Welcome to the shogunate_map_alteration wiki!
+
+[[キャラクター]]
