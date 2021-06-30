@@ -4,3 +4,4 @@ Welcome to the shogunate_map_alteration wiki!
 * [[ニックネーム]]
 * [[カラーネーム]]
 * [[マップ作成メモ]]
+* [[ローカリゼーション]]
